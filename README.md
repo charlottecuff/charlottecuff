@@ -33,6 +33,7 @@ I'm looking for **entry-level SOC analyst and GRC roles**. My interest in securi
 | [**distributed-file-storage-load-balancer**](https://github.com/charlottecuff/distributed-file-storage-load-balancer) | Java/JavaFX simulated cloud file store running on Docker Compose (MySQL and 4 storage containers) with a queue-based traffic scheduler | Salted PBKDF2 password hashing, role-based access; self-review found a command-injection risk and a shared salt |
 | [**cpp-timetable-scheduling-app**](https://github.com/charlottecuff/cpp-timetable-scheduling-app) | C++ console timetabling system with admin and student roles, backed by MySQL | Parameterised queries, role checks; self-review found plaintext passwords and SQL injection via dynamic table names |
 | [**flight-checker-python**](https://github.com/charlottecuff/flight-checker-python) | Python app that loads, searches and analyses flight data from CSV files | Data handling and input processing |
+| [**PokerNEA**](https://github.com/charlottecuff/PokerNEA) | My first project, built at 17: multiplayer Texas Hold'em in C# with WPF, a TCP client–server and SQL Server accounts | Parameterised SQL queries; README reflects on plaintext passwords and unencrypted traffic |
 
 ---
 
